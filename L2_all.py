@@ -145,7 +145,7 @@ def main(file_directory, output_file_directory):
                       + '\t' + str(lex_density) + '\t' + str(MATTR), file=data_to_write)
 
 
-# folder containing txt files to be processed
+# folder containing SUD conllu files to be processed
 kat = ['prepisy_SUD', 'REF_CZ', 'SUD_A1', 'SUD_A2', 'SUD_B1', 'SUD_B2', 'SUD_C1', 'SUD_neslovanske_A1', 'SUD_neslovanske_A2',
        'SUD_neslovanske_B1', 'SUD_neslovanske_B2', 'SUD_neslovanske_C1', 'SUD_slovanske_A1', 'SUD_slovanske_A2', 'SUD_slovanske_B1',
        'SUD_slovanske_B2', 'SUD_slovanske_C1']
@@ -153,5 +153,6 @@ for k in kat:
     print(f'Starting with {k}')
     file_directory = f'C:/Users/nogol/OneDrive - Ostravská univerzita/Dokumenty/QL/L2_all/SUD_conllu_files/{k}'
     output_file_directory = f'C:/Users/nogol/OneDrive - Ostravská univerzita/Dokumenty/QL/L2_all/vysledky/{k}'
+
 
     main(file_directory, output_file_directory)
